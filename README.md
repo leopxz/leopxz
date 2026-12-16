@@ -10,22 +10,8 @@ Você pode entrar em contato comigo através das **[Minhas Redes Sociais](https:
 
 ## Projetos em destaque
 
-### 🗼 [Torre de Controle](https://github.com/leopxz/torre-de-controle)
-
-[![CI](https://github.com/leopxz/torre-de-controle/actions/workflows/ci.yml/badge.svg)](https://github.com/leopxz/torre-de-controle/actions/workflows/ci.yml)
-
-Plataforma para registrar, monitorar e auditar automações de qualquer origem: scripts Python, fluxos n8n, Power Automate e bots de RPA. Cada robô avisa quando começa, termina ou falha, e a equipe acompanha tudo num único painel.
-
-- **API REST** em FastAPI com arquitetura em camadas (rotas, services e repositórios)
-- **Segurança:** login com JWT, senhas em Argon2 e API keys por automação, com escopo de acesso
-- **Vigia de saúde:** detecta robôs atrasados ou falhando, abre incidentes e envia um e-mail-resumo
-- **Painel web** com indicadores do dia, horas economizadas e saúde de cada automação
-- **Qualidade:** 200 testes (pytest), mypy strict, ruff e CI no GitHub Actions com PostgreSQL real
-- **Em uso real:** roda em piloto numa máquina Windows, como serviço, com backup diário
-
-`Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Alembic` · `HTMX` · `GitHub Actions`
-
 ### Automação e IA
+**[Torre de Controle – Monitoramento de automações](https://github.com/leopxz/torre-de-controle):** Plataforma em FastAPI e PostgreSQL que centraliza o monitoramento de automações (Python, n8n, Power Automate e RPA): registra cada execução, avisa por e-mail quando um robô atrasa ou falha e mostra tudo num painel web. Tem login com JWT, API keys por automação e 200 testes automatizados.<br>
 **[Banco Jangada – Assistente financeiro com MCP](https://github.com/leopxz/banco-jangada):** Chat financeiro que usa o protocolo MCP (Model Context Protocol) conectado às APIs de Open Finance Pluggy e Plaid (Sandbox), simulando o app de um banco fictício. Usa apenas dados fictícios. [Ver app publicado](https://banco-jangada.lovable.app).<br>
 **[Detecção de fraude em transações de cartão](https://github.com/leopxz/Detec-o_fraude):** Notebook em Python (Google Colab) que analisa transações de cartão e treina modelos de Machine Learning para identificar fraudes.<br>
 **[Desafio Criativo – Planejamento de automação com n8n](https://github.com/leopxz/Desafio_Criativo):** Prompt estruturado para planejar fluxos de automação no n8n, definindo gatilhos, integrações e etapas do processo.<br>
