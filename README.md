@@ -6,7 +6,7 @@ Sou Tecnólogo em Análise e Desenvolvimento de Sistemas e trabalho com **automa
 
 Hoje meu foco é unir automação e inteligência artificial: agentes, integrações via API e fluxos que economizam tempo de equipes. 
 
-Você pode entrar em contato comigo através das **[Minhas Redes Sociais](https://linktr.ee/leopxz)** ou acessando **[Meu Site](https://leonardopaixao.online/)**
+Você pode entrar em contato comigo através das **[Minhas Redes Sociais](https://linktr.ee/leopxz)** ou acessando **[Meu Site](https://leonardopaixao.vercel.app/)**
 
 ## Projetos em destaque
 
